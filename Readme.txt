@@ -1,5 +1,7 @@
 # 🚲 Bike Rental Demand Prediction
 
+🔗 **Live Deployed App:https://bike-rental-demand-prediction-98e724mwybawxfquatagtf.streamlit.app
+
 ## 1. Problem Statement
 Predict hourly bike rental demand (`cnt`) based on weather conditions, seasonal patterns, and calendar/time features to help bike-sharing operators optimize fleet distribution.
 
